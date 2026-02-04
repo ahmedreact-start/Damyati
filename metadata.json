@@ -1,0 +1,6 @@
+
+{
+  "name": "Al Damyati & Iskandaron Restaurant",
+  "description": "Ultra-modern premium landing page for Dubai's legendary grill house, featuring AI-powered dining recommendations.",
+  "requestFramePermissions": ["geolocation"]
+}
